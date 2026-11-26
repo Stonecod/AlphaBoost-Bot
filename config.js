@@ -3,7 +3,7 @@ require("dotenv").config();
 module.exports = {
   BOT_TOKEN: process.env.BOT_TOKEN,
   ADMIN_ID: process.env.ADMIN_ID,
-  ADMIN_HANDLE: `@${(process.env.ADMIN_USERNAME || "M19_yrs").replace(/^@/, "")}`,
+  ADMIN_HANDLE: `@${(process.env.ADMIN_USERNAME || "AiresArc").replace(/^@/, "")}`,
   PAYMENT_WALLET: `BbyDNpq4nGgABRuer1RorRqi8rjWSzGwfcnP7NLvtuZX`,
 
   WELCOME_TEXT: 
